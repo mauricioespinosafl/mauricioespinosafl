@@ -89,7 +89,7 @@ I'm also the founder of **Kriterial SpA**, a software development and technology
 
 | Project | Description | Main Technologies |
 | --- | --- | --- |
-| **Rukawe** | EdTech and MusicTech platform for online music education, course management and digital commerce. | NestJS, Next.js, GraphQL, MySQL |
+| **[Rukawe](https://github.com/mauricioespinosafl/rukawe-showcase)** | EdTech and MusicTech platform for online music education, course management and digital commerce. | NestJS, Next.js, GraphQL, MySQL |
 | **ANFAPP 2.0** | Sports management platform focused on football competitions and administrative workflows. | NestJS, React, PostgreSQL |
 | **Prediction Portal** | Experimental stock price prediction and data analysis project. | Python, Django REST, Machine Learning |
 | **Destino Humboldt** | Tourism platform developed for a real client, focused on territorial promotion and tourism experiences. | Next.js, NestJS, MySQL |
