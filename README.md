@@ -94,7 +94,7 @@ I'm also the founder of **Kriterial SpA**, a software development and technology
 | **[Prediction Portal](https://github.com/mauricioespinosafl/prediction-portal-showcase)** | Independent full-stack machine learning project focused on financial time-series analysis and LSTM modeling. | Python, Django REST, React, Keras |
 | **Destino Humboldt** | Tourism platform developed for a real client, focused on territorial promotion and tourism experiences. | Next.js, NestJS, MySQL |
 | **Kriterial** | Corporate software ecosystem for technology consulting and business solutions. | Next.js, React, TypeScript, Django |
-| **Kriterial AI** | AI agent MVP focused on service information, requirements gathering and business workflows. | TypeScript, AI Tools, Data Validation |
+| **[Kriterial AI](https://github.com/mauricioespinosafl/kriterial-ai-showcase)** | Functional business AI agent built with Microsoft Azure AI Foundry, focused on intelligent tools, requirements gathering and business automation. | Azure AI Foundry, TypeScript, AI Agents, Structured Outputs |
 | **ScanniVibe** | International software project where I contributed as a backend developer and technical lead. | Backend Engineering, APIs, Architecture |
 
 Detailed project showcases and selected technical demonstrations are being prepared.
