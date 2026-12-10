@@ -91,7 +91,7 @@ I'm also the founder of **Kriterial SpA**, a software development and technology
 | --- | --- | --- |
 | **[Rukawe](https://github.com/mauricioespinosafl/rukawe-showcase)** | EdTech and MusicTech platform for online music education, course management and digital commerce. | NestJS, Next.js, GraphQL, MySQL |
 | **ANFAPP 2.0** | Sports management platform focused on football competitions and administrative workflows. | NestJS, React, PostgreSQL |
-| **Prediction Portal** | Experimental stock price prediction and data analysis project. | Python, Django REST, Machine Learning |
+| **[Prediction Portal](https://github.com/mauricioespinosafl/prediction-portal-showcase)** | Independent full-stack machine learning project focused on financial time-series analysis and LSTM modeling. | Python, Django REST, React, Keras |
 | **Destino Humboldt** | Tourism platform developed for a real client, focused on territorial promotion and tourism experiences. | Next.js, NestJS, MySQL |
 | **Kriterial** | Corporate software ecosystem for technology consulting and business solutions. | Next.js, React, TypeScript, Django |
 | **Kriterial AI** | AI agent MVP focused on service information, requirements gathering and business workflows. | TypeScript, AI Tools, Data Validation |
