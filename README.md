@@ -28,12 +28,16 @@ I'm also the founder of **Kriterial SpA**, a software development and technology
 - Business process automation and AI-powered solutions.
 - Development of proprietary software products.
 
+
 ### WorldFlow Tech — United Kingdom
 **Backend Developer / Tech Lead | Dec 2025 – Jul 2026**
 
-- Backend development for an international software project.
-- API development, technical coordination and software architecture.
-- Collaboration with an international development team.
+- Backend development using Python and Django REST Framework.
+- REST API implementation and backend MVP stabilization.
+- Technical leadership and coordination of development activities.
+- API contracts and frontend integration readiness.
+- Automated testing, technical documentation and spec-driven development.
+
 
 ### SLEP Puerto Cordillera — Chile
 **Software Developer | Feb 2025 – Oct 2025**
@@ -95,7 +99,8 @@ I'm also the founder of **Kriterial SpA**, a software development and technology
 | **Destino Humboldt** | Tourism platform developed for a real client, focused on territorial promotion and tourism experiences. | Next.js, NestJS, MySQL |
 | **Kriterial** | Corporate software ecosystem for technology consulting and business solutions. | Next.js, React, TypeScript, Django |
 | **[Kriterial AI](https://github.com/mauricioespinosafl/kriterial-ai-showcase)** | Functional business AI agent built with Microsoft Azure AI Foundry, focused on intelligent tools, requirements gathering and business automation. | Azure AI Foundry, TypeScript, AI Agents, Structured Outputs |
-| **ScanniVibe** | International software project where I contributed as a backend developer and technical lead. | Backend Engineering, APIs, Architecture |
+| **[ScanniVibe](https://github.com/mauricioespinosafl/scannivibe-case-study)** | International professional experience at WorldFlow Tech, UK, as Backend Developer and Tech Lead, focused on backend engineering and MVP stabilization. | Python, Django REST Framework, PostgreSQL, REST APIs, SDD |
+
 
 Detailed project showcases and selected technical demonstrations are being prepared.
 
