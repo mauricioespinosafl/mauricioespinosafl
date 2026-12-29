@@ -1,4 +1,3 @@
-
 # Hi, I'm Mauricio Espinosa
 
 ### Software Engineer | Backend & Full Stack | Applied AI & Cloud
@@ -33,7 +32,7 @@ I'm also the founder of **[Kriterial SpA](https://kriterial.cl)**, a software de
 - Direct collaboration with clients and stakeholders.
 - Development of backend and full-stack applications.
 - AI-powered solutions and intelligent business automation.
-- Development and deployment of Kriterialin, an AI-powered commercial agent.
+- Designed, developed and deployed Kriterialin 2.0, an AI-powered commercial agent, with more than 6,200 automated tests passed.
 - Corporate training on generative AI, intelligent agents and AI-assisted software development.
 
 ### WorldFlow Tech — United Kingdom
@@ -99,14 +98,14 @@ I'm also the founder of **[Kriterial SpA](https://kriterial.cl)**, a software de
 
 ### Applied Artificial Intelligence
 
-- AI agent development and tool design.
+- AI agent development, Function Calling and structured tool design.
 - Large language model integration.
 - Conversation and context management.
 - Structured outputs and runtime validation.
-- Intelligent workflow orchestration.
-- Token efficiency and consumption controls.
+- Intelligent workflow and inference orchestration.
+- Token efficiency, inference budgets and cost controls.
 - Machine learning and data analysis.
-- AI-assisted software development with human oversight.
+- AI-assisted software development using Claude Code, OpenCode and other AI copilots, with human oversight and architectural control.
 
 ### Security & Reliability
 
@@ -117,7 +116,7 @@ I'm also the founder of **[Kriterial SpA](https://kriterial.cl)**, a software de
 - Distributed session management.
 - API validation and rate limiting.
 - Server-side configuration and secret management.
-- Secure production observability.
+- Secure production observability and operational safeguards.
 
 ### Software Engineering & Quality
 
@@ -136,33 +135,35 @@ I'm also the founder of **[Kriterial SpA](https://kriterial.cl)**, a software de
 
 ## Featured Projects
 
-### Kriterial AI — Production AI Agent
+### Kriterial AI — Kriterialin 2.0 | Production AI Agent
 
-**Kriterialin** is an AI-powered commercial agent developed for Kriterial SpA.
+**Kriterialin 2.0** is an AI-powered commercial agent that I designed, developed and deployed for Kriterial SpA on December 29, 2026.
 
-The system helps potential clients clarify business requirements, explore technology solutions, define preliminary project scopes, and continue conversations through WhatsApp.
+The system helps potential clients clarify business needs, explore technology solutions, define preliminary project scopes, and continue conversations through WhatsApp.
 
-**Architecture:**
+**Architecture and engineering:**
 
-- Next.js and TypeScript.
-- Microsoft Azure AI Foundry and GPT-5.4-mini.
-- Structured agent tools and runtime validation.
-- Redis and Upstash for distributed conversations and sessions.
-- Vercel for application deployment.
-- OIDC federated authentication and Azure RBAC.
-- Rate limiting, token controls and production safeguards.
+- Next.js, React and TypeScript for the application and server-side API.
+- Microsoft Azure AI Foundry and GPT-5.4-mini for LLM integration.
+- Inference orchestration, Function Calling, structured tools and runtime validation.
+- Redis and Upstash for distributed session management and conversational continuity.
+- Vercel for cloud application deployment.
+- Federated identity using OIDC and Azure RBAC for secure service integration.
+- Rate limiting, concurrency controls, token consumption and economic budget safeguards.
+- Secure observability, automated testing and production-oriented reliability controls.
 
 **Engineering milestones:**
 
-- MVP v1.0.4 deployed and validated in production.
-- 508 automated tests passed across 32 test files in the latest recorded comprehensive validation.
-- TypeScript, ESLint and build checks passed.
-- Distributed session continuity validated.
-- Production access and consumption controls implemented.
-- WhatsApp handoff validated.
+- Kriterialin 2.0 deployed on December 29, 2026.
+- More than 6,200 automated tests passed during development and validation.
+- Evolution from MVP v1.0.4 into a substantially expanded agent architecture.
+- Integration of LLM APIs, inference orchestration, structured tools and distributed state.
+- Security, resource consumption, cost control and observability incorporated into the engineering workflow.
+- Developed using Spec-Driven Development (SDD), incremental validation and human-supervised AI-assisted engineering.
 
-Production availability has been validated under controlled testing conditions.
+**Engineering approach:** I use AI agents as copilots for planning, implementation, review, debugging and documentation. I retain responsibility for requirements, architecture, technical decisions and validation of the resulting software.
 
+[Explore Kriterialin](https://kriterial.cl/cotizar) |
 [Technical Showcase](https://github.com/mauricioespinosafl/kriterial-ai-showcase) |
 [Kriterial Website](https://kriterial.cl)
 
@@ -170,7 +171,7 @@ Production availability has been validated under controlled testing conditions.
 
 | Project | Description | Main Technologies |
 | --- | --- | --- |
-| [Kriterial AI](https://github.com/mauricioespinosafl/kriterial-ai-showcase) | Production-validated business AI agent focused on requirements gathering and commercial automation. | Next.js, TypeScript, Azure AI Foundry, Redis, Vercel |
+| [Kriterialin 2.0](https://github.com/mauricioespinosafl/kriterial-ai-showcase) | Kriterialin 2.0: deployed commercial AI agent with inference orchestration, distributed sessions and cost controls. | Next.js, TypeScript, Azure AI Foundry, Redis, Vercel |
 | [ScanniVibe](https://github.com/mauricioespinosafl/scannivibe-case-study) | International professional project at WorldFlow Tech UK, focused on backend engineering and MVP stabilization. | Python, Django REST Framework, PostgreSQL, Docker |
 | [Rukawe](https://github.com/mauricioespinosafl/rukawe-showcase) | Independent EdTech and MusicTech platform for online music education, course management and digital commerce. | NestJS, Next.js, GraphQL, MySQL |
 | Destino Humboldt | Client project focused on regenerative tourism, cultural heritage and territorial promotion. | Next.js, NestJS, MySQL |
